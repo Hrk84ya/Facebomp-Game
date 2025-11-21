@@ -30,6 +30,29 @@ button:hover {
     background-color: #005699;
 }
 
+.difficulty-selector {
+    margin-bottom: 20px;
+}
+
+.difficulty-selector label {
+    font-size: 1.2rem;
+    margin-right: 10px;
+}
+
+.difficulty-selector select {
+    padding: 8px 12px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    background-color: #006bb3;
+    color: white;
+    cursor: pointer;
+}
+
+.difficulty-selector select:hover {
+    background-color: #005699;
+}
+
 #score {
     font-size: 32px;
     margin: 20px 0;
